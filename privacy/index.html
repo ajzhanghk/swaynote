@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 随记随享 SwayNote</title>
+<meta name="title-zh" content="隐私政策 · 随记随享 SwayNote">
+<meta name="title-en" content="Privacy Policy · SwayNote">
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/logo.png" alt=""><span>随记随享 SwayNote</span></a>
+  <nav class="lang-switch"><a href="#zh">中文</a> · <a href="#en">English</a></nav>
+</header>
+<main>
+
+<article data-lang="zh">
+<h1>隐私政策</h1>
+<p class="updated">最后更新：2026 年 12 月 6 日</p>
+
+<p class="lead">随记随享（SwayNote）是一个手写笔记工具，有 iPad / iPhone App 和网页版（swaynote.app）。我们（随记随享的开发者）尽量少收数据：
+不登录也能用；登录是为了在你自己的设备之间同步。我们不卖数据、不放广告、不做统计和追踪。</p>
+
+<h2>一、不登录的时候</h2>
+<p>你写的页、专辑、插的图片都只存在这台设备上（网页版存在这个浏览器的本地存储里），不会上传到任何服务器。
+我们看不到，也拿不到。用网页版的话注意：清除浏览器的网站数据，会把没登录时写的笔记一起删掉 —— 先在「设置 → 导出整库」留一份。</p>
+
+<h2>二、登录之后，我们存什么</h2>
+<table>
+  <tr><th>数据</th><th>用来做什么</th></tr>
+  <tr><td>邮箱、密码</td><td>账号登录。密码由认证服务加密存储，我们看不到明文。</td></tr>
+  <tr><td>你的笔记：页（笔迹、标题、文字）、专辑（名字、封面、顺序）、插入的图片</td><td>在你登录的各台设备之间同步。</td></tr>
+  <tr><td>AI 设置：你选的服务商、地址、模型、API Key</td><td>让你登录的每台设备都能用同一套设置（见第三节）。</td></tr>
+  <tr><td>同步用的技术记录（修改时间、版本号、操作编号）</td><td>保证同步不丢、不重。</td></tr>
+  <tr><td>登录时间、IP 地址等认证日志</td><td>由认证服务为了安全记录（例如防止暴力破解）。</td></tr>
+</table>
+<p>这些数据只有你本人登录后才能读写 —— 数据库按账号隔离，别的用户读不到你的任何内容。</p>
+
+<h2>三、AI 生成文案</h2>
+<p>随享卡里的「生成文案」是可选功能，要你自己填一个 AI 服务商的 API Key 才能用
+（OpenAI、阿里云通义千问、OpenRouter，或你自己填的 OpenAI 兼容地址）。</p>
+<ul>
+  <li><strong>第一次用之前会先问你。</strong>会说明要发送什么、发给哪一家；换了服务商或地址会重新问。
+    可以在「设置 → AI」里随时收回。</li>
+  <li><strong>发送什么：</strong>这一页的画面图片，以及这页上已有的文字。</li>
+  <li><strong>怎么发：</strong>从你的设备直接发给你选的服务商，用的是你自己的 Key，不经过我们的服务器。
+    服务商如何处理这些内容，以它们自己的隐私政策为准。</li>
+  <li><strong>Key 存在哪：</strong>这台设备的钥匙串里（不随 iCloud 钥匙串同步；网页版存在这个浏览器里），
+    以及你账号的云端设置里（只有你本人读得到），这样你登录的其他设备不用再填一次。
+    退出登录会清掉设备上的这份。</li>
+</ul>
+
+<h2>四、我们用到的服务</h2>
+<ul>
+  <li><strong>Supabase</strong>：账号认证、数据库和图片存储。数据存放在 Supabase 托管的服务器上
+    （<span class="todo">项目所在区域：待填</span>）。</li>
+  <li><strong>邮件服务</strong>：只用来发注册确认和重设密码的邮件。</li>
+  <li><strong>GitHub Pages</strong>：托管 swaynote.app 网站（网页版和这几页）。</li>
+  <li><strong>Apple</strong>：如果你在系统设置里同意「与 App 开发者共享」，Apple 会把匿名的崩溃报告转给我们。
+    我们没有加任何第三方统计或崩溃收集工具。</li>
+</ul>
+<p>你的数据可能在你所在国家或地区以外的服务器上存储和处理。</p>
+
+<h2>五、照片</h2>
+<ul>
+  <li>插入图片时用的是系统的照片选择器（网页版是浏览器的文件选择）：只有你选中的那几张会进入 App，我们读不到你的相册。</li>
+  <li>把随享卡存进相册时，系统会请你允许「添加到相册」—— 只能添加，不能读取。</li>
+</ul>
+
+<h2>六、保留多久，怎么删</h2>
+<ul>
+  <li><strong>删除一页：</strong>内容（笔迹、文字）立刻从云端清掉；只留一个很小的删除记号
+    （页的编号、标题和删除时间），让你的其他设备知道这页已经删了。</li>
+  <li><strong>删除账号：</strong>在 App 里「设置 → 账号 → 删除账号」，输一遍邮箱确认。
+    会立即删除：云端的所有专辑、页、图片，云端的 AI 设置（包括 Key），同步记录，账号本身；
+    以及这台设备上这个账号的笔记。没登录时写在设备上的笔记不受影响。
+    删除不能撤销 —— 想留一份的话，先在「设置 → 导出整库」导出备份。</li>
+  <li><strong>备份：</strong>服务商的数据库备份里可能还会留有已删除的数据，最长 7 天后随备份轮换消失。</li>
+  <li>没有删除的数据，在你的账号存在期间一直保留。</li>
+</ul>
+
+<h2>七、你的权利</h2>
+<p>你可以随时在 App 里查看、修改、导出（「设置 → 导出整库」）和删除你的数据。
+依你所在地的法律，你可能还享有其他权利（例如要求我们说明处理了哪些数据）；
+有任何请求，写信到 <a href="mailto:support@swaynote.app">support@swaynote.app</a>，我们会在 30 天内答复。</p>
+
+<h2>八、儿童</h2>
+<p>随记随享不面向 13 岁以下的儿童，我们不会有意收集儿童的个人信息。
+如果你认为有儿童向我们提供了个人信息，请联系我们，我们会删除。</p>
+
+<h2>九、网站和网页版</h2>
+<p>swaynote.app 不用 Cookie、不做统计和追踪。网页版把笔记、登录状态和设置存在你浏览器的本地存储（IndexedDB、localStorage）里，只在这个浏览器上。
+网站由 GitHub Pages 托管，GitHub 可能为了安全和运营记录访问日志（例如 IP 地址），详见 GitHub 的隐私声明。</p>
+
+<h2>十、变更</h2>
+<p>这份政策改动时，我们会更新本页顶部的日期；重大变化会在本页和 App 的更新说明里写明。</p>
+
+<h2>联系我们</h2>
+<p><a href="mailto:support@swaynote.app">support@swaynote.app</a></p>
+</article>
+
+<article data-lang="en">
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: December 6, 2026</p>
+
+<p class="lead">SwayNote (随记随享) is a handwriting notes tool, with iPad / iPhone apps and a web version at swaynote.app. We, its developer, collect as little as we can.
+You can use it without an account; signing in is only for syncing between your own devices.
+We don't sell data, show ads, or run analytics or tracking.</p>
+
+<h2>1. Without an account</h2>
+<p>Your pages, albums and inserted images stay on your device (in the web version, in this browser's local storage). Nothing is uploaded, and we can't see any of it.
+In the web version, clearing the browser's site data also deletes notes written while signed out, so keep a copy with Settings → Export Library first.</p>
+
+<h2>2. With an account: what we store</h2>
+<table>
+  <tr><th>Data</th><th>Why</th></tr>
+  <tr><td>Email and password</td><td>To sign you in. The password is stored hashed by the authentication service; we never see it.</td></tr>
+  <tr><td>Your notes: pages (ink, titles, text), albums (names, covers, order), inserted images</td><td>To sync across the devices you sign in on.</td></tr>
+  <tr><td>AI settings: provider, address, model and API key</td><td>So every device you sign in on uses the same settings (see section 3).</td></tr>
+  <tr><td>Sync records (change times, version numbers, operation IDs)</td><td>So syncing never loses or duplicates changes.</td></tr>
+  <tr><td>Sign-in times, IP addresses and similar auth logs</td><td>Kept by the authentication service for security, such as stopping password guessing.</td></tr>
+</table>
+<p>Only you, when signed in, can read or change this data. The database separates accounts, so no other user can read anything of yours.</p>
+
+<h2>3. AI-drafted card text</h2>
+<p>"Draft Copy" on a share card is optional. It only works after you enter an API key from an AI provider
+(OpenAI, Alibaba Cloud Qwen, OpenRouter, or any OpenAI-compatible address you enter).</p>
+<ul>
+  <li><strong>We ask first.</strong> Before the first use, the app explains what will be sent and to whom.
+    It asks again if you change the provider or address, and you can withdraw consent in Settings → AI.</li>
+  <li><strong>What is sent:</strong> an image of the page, plus any text already on it.</li>
+  <li><strong>How:</strong> directly from your device to the provider you chose, using your own key. It does not pass through our servers.
+    The provider's own privacy policy covers what it does with that content.</li>
+  <li><strong>Where the key is kept:</strong> in this device's keychain (not synced through iCloud Keychain; in the web version, in this browser),
+    and in your account's cloud settings, readable only by you, so your other devices don't need it entered again.
+    Signing out removes the copy on the device.</li>
+</ul>
+
+<h2>4. Services we use</h2>
+<ul>
+  <li><strong>Supabase</strong> for sign-in, the database and image storage. Data is stored on servers Supabase hosts
+    (<span class="todo">project region: to be filled in</span>).</li>
+  <li><strong>An email service</strong>, only to send sign-up confirmation and password reset emails.</li>
+  <li><strong>GitHub Pages</strong> hosts the swaynote.app website (the web version and these pages).</li>
+  <li><strong>Apple</strong>: if you turned on "Share With App Developers" in system settings, Apple passes us anonymous crash reports.
+    We have not added any third-party analytics or crash reporting.</li>
+</ul>
+<p>Your data may be stored and processed outside the country or region where you live.</p>
+
+<h2>5. Photos</h2>
+<ul>
+  <li>Inserting an image uses the system photo picker (in the web version, the browser's file picker): only the photos you pick reach the app. We can't read your library.</li>
+  <li>Saving a share card to Photos asks for "Add Photos Only" permission, which can add but not read.</li>
+</ul>
+
+<h2>6. How long we keep data, and deleting it</h2>
+<ul>
+  <li><strong>Deleting a page</strong> removes its content (ink and text) from the cloud at once.
+    A small deletion marker (the page's ID, title and deletion time) stays so your other devices know it was deleted.</li>
+  <li><strong>Deleting your account:</strong> in the app, go to Settings → Account → Delete Account and type your email to confirm.
+    This immediately deletes all albums, pages and images in the cloud, your cloud AI settings (including the key),
+    sync records, the account itself, and this account's notes on the device.
+    Notes written on the device while signed out are not affected.
+    This can't be undone. To keep a copy, use Settings → Export Library first.</li>
+  <li><strong>Backups:</strong> deleted data may remain in the provider's database backups for up to 7 days until they rotate out.</li>
+  <li>Data you haven't deleted is kept while your account exists.</li>
+</ul>
+
+<h2>7. Your rights</h2>
+<p>You can view, change, export (Settings → Export Library) and delete your data in the app at any time.
+Depending on where you live, you may have further rights, such as asking what data we process.
+Send any request to <a href="mailto:support@swaynote.app">support@swaynote.app</a> and we'll reply within 30 days.</p>
+
+<h2>8. Children</h2>
+<p>SwayNote is not directed at children under 13, and we don't knowingly collect their personal information.
+If you believe a child has given us personal information, contact us and we'll delete it.</p>
+
+<h2>9. The website and web version</h2>
+<p>swaynote.app uses no cookies, analytics or tracking. The web version keeps your notes, sign-in and settings in your browser's local storage (IndexedDB, localStorage), on that browser only.
+The site is hosted on GitHub Pages; GitHub may keep access logs (such as IP addresses) for security and operations, as described in GitHub's privacy statement.</p>
+
+<h2>10. Changes</h2>
+<p>When this policy changes we'll update the date at the top. Significant changes will be noted on this page and in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:support@swaynote.app">support@swaynote.app</a></p>
+</article>
+
+</main>
+<footer class="bottom">
+  <a href="/privacy/">隐私政策 Privacy</a><a href="/terms/">用户协议 Terms</a><a href="/support/">帮助 Support</a>
+</footer>
+<script src="/lang.js"></script>
+</body>
+</html>

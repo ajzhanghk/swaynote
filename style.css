@@ -1,0 +1,63 @@
+/* swaynote.app — 产品主页的公共样式（纸色、墨色，和 App 一样） */
+:root {
+  --paper: #f4f1e6;
+  --card: #fffdf6;
+  --ink: #2f3932;
+  --muted: #6b726c;
+  --line: rgba(47, 57, 50, .14);
+  --accent: #8a4b2a;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 16px/1.7 -apple-system, "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+}
+a { color: var(--accent); }
+header.top {
+  max-width: 760px; margin: 0 auto; padding: 20px 24px 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none;
+         font-family: Georgia, "Songti SC", "STSong", "Noto Serif SC", serif; font-weight: 700; font-size: 19px; }
+.brand img { width: 34px; height: 34px; border-radius: 8px; }
+.brand span { white-space: nowrap; }
+.lang-switch { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.lang-switch a { color: var(--muted); text-decoration: none; padding: 2px 6px; border-radius: 6px; }
+.lang-switch a.on { color: var(--ink); background: rgba(0,0,0,.06); }
+main { max-width: 760px; margin: 0 auto; padding: 8px 24px 64px; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+          padding: 28px 32px 32px; margin-top: 18px; }
+h1 { font-family: Georgia, "Songti SC", "STSong", "Noto Serif SC", serif;
+     font-size: 30px; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 30px 0 6px; }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+p, li { margin: 6px 0; }
+ul { padding-left: 1.3em; }
+.updated { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+.lead { font-size: 17px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+.todo { background: #fff1b8; padding: 0 4px; border-radius: 4px; }
+footer.bottom { max-width: 760px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 14px; }
+footer.bottom a { color: var(--muted); margin-right: 14px; }
+.hero { text-align: center; padding: 56px 0 24px; }
+.hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+.hero h1 { font-size: 40px; margin-top: 18px; }
+.hero .soon { display: inline-block; margin-top: 18px; padding: 8px 18px; border-radius: 999px;
+              border: 1px solid var(--line); background: var(--card); color: var(--muted); }
+
+/* 中英两份写在同一页：有 JS 时只显示一种（按 #en / #zh 或浏览器语言），没 JS 时两份都显示 */
+html.js-lang [data-lang] { display: none; }
+html.js-lang.show-zh [data-lang="zh"], html.js-lang.show-en [data-lang="en"] { display: revert; }
+
+@media (max-width: 560px) {
+  header.top { padding: 16px 16px 0; }
+  main { padding: 4px 12px 48px; }
+  .brand { font-size: 16px; gap: 8px; }
+  .brand img { width: 28px; height: 28px; }
+  article { padding: 22px 18px 24px; border-radius: 12px; }
+  h1 { font-size: 26px; }
+  .hero h1 { font-size: 32px; }
+}
